@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mane-Kelsa</string>
+    <string name="login_title">Welcome to Mane-Kelsa</string>
+    <string name="login_subtitle">Find local work or hire help nearby</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="send_otp">Send OTP</string>
+    <string name="enter_otp">Enter OTP</string>
+    <string name="verify_otp">Verify OTP</string>
+    <string name="select_role">Select Your Role</string>
+    <string name="role_worker">I am looking for work\n(Worker)</string>
+    <string name="role_employer">I want to hire help\n(Employer)</string>
+    <string name="available_today">I am available today</string>
+    <string name="search_hint">Search workers, skills...</string>
+    <string name="nearby_workers">Nearby Workers</string>
+    <string name="profile">Profile</string>
+    <string name="call_now">Call Now</string>
+    <string name="whatsapp">WhatsApp</string>
+</resources>

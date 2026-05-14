@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಮನೆ-ಕೆಲಸ</string>
+    <string name="login_title">ಮನೆ-ಕೆಲಸಕ್ಕೆ ಸ್ವಾಗತ</string>
+    <string name="login_subtitle">ಸ್ಥಳೀಯ ಕೆಲಸ ಹುಡುಕಿ ಅಥವಾ ಸಹಾಯಕರನ್ನು ನೇಮಿಸಿಕೊಳ್ಳಿ</string>
+    <string name="phone_number">ಮೊಬೈಲ್ ಸಂಖ್ಯೆ</string>
+    <string name="send_otp">OTP ಕಳುಹಿಸಿ</string>
+    <string name="enter_otp">OTP ನಮೂದಿಸಿ</string>
+    <string name="verify_otp">OTP ಪರಿಶೀಲಿಸಿ</string>
+    <string name="select_role">ನಿಮ್ಮ ಪಾತ್ರವನ್ನು ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="role_worker">ನಾನು ಕೆಲಸ ಹುಡುಕುತ್ತಿದ್ದೇನೆ\n(ಕೆಲಸಗಾರ)</string>
+    <string name="role_employer">ನನಗೆ ಕೆಲಸಗಾರರು ಬೇಕು\n(ಮಾಲೀಕ)</string>
+    <string name="available_today">ನಾನು ಇಂದು ಲಭ್ಯವಿದ್ದೇನೆ</string>
+    <string name="search_hint">ಕೆಲಸಗಾರರನ್ನು, ಕೌಶಲ್ಯಗಳನ್ನು ಹುಡುಕಿ...</string>
+    <string name="nearby_workers">ಹತ್ತಿರದ ಕೆಲಸಗಾರರು</string>
+    <string name="profile">ಪ್ರೊಫೈಲ್</string>
+    <string name="call_now">ಈಗ ಕರೆ ಮಾಡಿ</string>
+    <string name="whatsapp">ವಾಟ್ಸಾಪ್</string>
+</resources>
